@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PluginContracts/PluginContracts.csproj" />
+  <Project Path="PluginHost/PluginHost.csproj" />
+  <Project Path="SamplePlugins/SamplePlugins.csproj" />
+  <Project Path="task10tests/task10tests.csproj" />
+</Solution>
