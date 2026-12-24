@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MetadataLib/MetadataLib.csproj" />
+  <Project Path="MetadataViewer/MetadataViewer.csproj" />
+  <Project Path="task09tests/task09tests.csproj" />
+</Solution>
